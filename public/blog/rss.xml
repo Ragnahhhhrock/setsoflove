@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:24:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:38:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Balancing training and a relationship</title>
+      <link>https://setsoflove.com/blog/balancing-training-and-a-relationship/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/balancing-training-and-a-relationship/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:38:00 +0800</pubDate>
+      <category>Dating around training</category>
+      <description>To balance gym and relationship time, use regular calendar talks, stay flexible, share some time and notice when training becomes a way to avoid things.</description>
+    </item>
     <item>
       <title>How to report a profile on SetsOfLove</title>
       <link>https://setsoflove.com/blog/how-to-report-a-profile/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 13:59:00 +0800</pubDate>
       <category>Dating safely</category>
       <description>A first date safety checklist for before, during and after: choose a public place, tell a friend, charge your phone and trust your gut.</description>
-    </item>
-    <item>
-      <title>Squat basics: setup, depth and common mistakes</title>
-      <link>https://setsoflove.com/blog/squat-basics/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/squat-basics/</guid>
-      <pubDate>Thu, 05 Nov 2026 19:17:00 +0800</pubDate>
-      <category>Lifts and gym life</category>
-      <description>Squat form for beginners: stance, bracing, depth and the common mistakes to avoid. Learn with light loads and get a qualified coach to check you.</description>
     </item>
   </channel>
 </rss>
