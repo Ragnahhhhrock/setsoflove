@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:38:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:23:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to introduce two friends who both train</title>
+      <link>https://setsoflove.com/blog/how-to-introduce-friends-who-train/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/how-to-introduce-friends-who-train/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:23:00 +0800</pubDate>
+      <category>Meeting people at the gym</category>
+      <description>Want to introduce friends for dating? Ask each one privately first, keep it light, share a profile link only with consent, then step back.</description>
+    </item>
     <item>
       <title>Balancing training and a relationship</title>
       <link>https://setsoflove.com/blog/balancing-training-and-a-relationship/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 07 Nov 2026 06:47:00 +0800</pubDate>
       <category>Connection and intent</category>
       <description>Dating over 40 when you train comes down to honesty, shared values and treating people as individuals. Practical ways to show up as yourself.</description>
-    </item>
-    <item>
-      <title>A first date safety checklist</title>
-      <link>https://setsoflove.com/blog/first-date-safety-checklist/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/first-date-safety-checklist/</guid>
-      <pubDate>Fri, 06 Nov 2026 13:59:00 +0800</pubDate>
-      <category>Dating safely</category>
-      <description>A first date safety checklist for before, during and after: choose a public place, tell a friend, charge your phone and trust your gut.</description>
     </item>
   </channel>
 </rss>
