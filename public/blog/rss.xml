@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:01:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:35:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Joined a new gym? How to meet people without forcing it</title>
+      <link>https://setsoflove.com/blog/meeting-people-at-a-new-gym/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/meeting-people-at-a-new-gym/</guid>
+      <pubDate>Sat, 12 Dec 2026 19:35:00 +0800</pubDate>
+      <category>Meeting people at the gym</category>
+      <description>New gym, no friends yet? Learn the quiet hours, pick a regular slot, try a class and keep small talk easy to help you meet people at a new gym.</description>
+    </item>
     <item>
       <title>How to handle rejection gracefully</title>
       <link>https://setsoflove.com/blog/how-to-handle-rejection-gracefully/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 13 Nov 2026 13:31:00 +0800</pubDate>
       <category>Meeting people at the gym</category>
       <description>Gym rejection feels awkward, but a calm exit, no lingering and an unchanged routine get you back to normal quickly. Here is what to do and not do.</description>
-    </item>
-    <item>
-      <title>Is it safe to share your profile link?</title>
-      <link>https://setsoflove.com/blog/is-it-safe-to-share-your-profile-link/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/is-it-safe-to-share-your-profile-link/</guid>
-      <pubDate>Thu, 12 Nov 2026 12:29:00 +0800</pubDate>
-      <category>Dating safely</category>
-      <description>Is it safe to share your dating profile link? What a SetsOfLove profile shows, who can see it, how to limit it and what to do if you want it down.</description>
     </item>
   </channel>
 </rss>
