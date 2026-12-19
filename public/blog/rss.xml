@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:01:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:12:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why SetsOfLove has no messages, comments or algorithm</title>
+      <link>https://setsoflove.com/blog/why-setsoflove-has-no-messages/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/why-setsoflove-has-no-messages/</guid>
+      <pubDate>Sun, 20 Dec 2026 06:12:00 +0800</pubDate>
+      <category>Profiles and photos</category>
+      <description>Why this dating app has no messages, comments, likes or algorithm, what that protects, and the honest trade-offs members should know about.</description>
+    </item>
     <item>
       <title>Gym small talk: 15 easy openers that don&#x27;t sound like lines</title>
       <link>https://setsoflove.com/blog/gym-small-talk-starters/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 21 Nov 2026 19:03:00 +0800</pubDate>
       <category>Profiles and photos</category>
       <description>Lift stats on a dating profile are optional. Here are the pros and cons, a simple decision rule and how SetsOfLove shows kg and lb.</description>
-    </item>
-    <item>
-      <title>How to make friends at the gym as an adult</title>
-      <link>https://setsoflove.com/blog/how-to-make-friends-at-the-gym/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/how-to-make-friends-at-the-gym/</guid>
-      <pubDate>Fri, 20 Nov 2026 11:16:00 +0800</pubDate>
-      <category>Meeting people at the gym</category>
-      <description>Want to make friends at the gym? Be a regular, build small repeat moments, ask for a spot politely and give it weeks rather than days.</description>
     </item>
   </channel>
 </rss>
