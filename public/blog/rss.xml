@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:16:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:59:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why introductions through mutual friends can feel safer</title>
+      <link>https://setsoflove.com/blog/introductions-through-mutual-friends/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/introductions-through-mutual-friends/</guid>
+      <pubDate>Wed, 23 Dec 2026 13:59:00 +0800</pubDate>
+      <category>Dating safely</category>
+      <description>Meeting through mutual friends gives you context and someone to ask. It&#x27;s not a guarantee of safety, so here&#x27;s how to keep sensible habits too.</description>
+    </item>
     <item>
       <title>How to find a training partner</title>
       <link>https://setsoflove.com/blog/how-to-find-a-training-partner/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 13:27:00 +0800</pubDate>
       <category>Dating safely</category>
       <description>Consent and gym photos: why other people stay out of your frame, how to take a mirror selfie without catching anyone, and what to do if filmed.</description>
-    </item>
-    <item>
-      <title>kg to lb: converting your lifts</title>
-      <link>https://setsoflove.com/blog/kg-to-lb-converting-your-lifts/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/kg-to-lb-converting-your-lifts/</guid>
-      <pubDate>Mon, 23 Nov 2026 11:25:00 +0800</pubDate>
-      <category>Lifts and gym life</category>
-      <description>Kg to lbs gym conversion made simple: the formula, a table of common plate and bar weights, how to convert back and how to round sensibly.</description>
     </item>
   </channel>
 </rss>
