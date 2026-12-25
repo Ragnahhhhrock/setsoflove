@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:27:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:19:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Training partner or date? How to tell the difference</title>
+      <link>https://setsoflove.com/blog/training-partner-or-date/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/training-partner-or-date/</guid>
+      <pubDate>Fri, 25 Dec 2026 17:19:00 +0800</pubDate>
+      <category>Meeting people at the gym</category>
+      <description>Training partner or date? Learn which signals are real, how to ask plainly and kindly, and how to protect a good partnership if feelings differ.</description>
+    </item>
     <item>
       <title>First date conversation topics beyond training</title>
       <link>https://setsoflove.com/blog/first-date-conversation-topics-beyond-training/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 19:44:00 +0800</pubDate>
       <category>Perth and Australia</category>
       <description>Training in summer heat in Australia: when to train, how to drink enough, protect your skin and spot the signs of heat illness, with general advice only.</description>
-    </item>
-    <item>
-      <title>Meeting people in group fitness classes: what actually works</title>
-      <link>https://setsoflove.com/blog/meeting-people-in-group-fitness-classes/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/meeting-people-in-group-fitness-classes/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:07:00 +0800</pubDate>
-      <category>Meeting people at the gym</category>
-      <description>Want to meet people in group fitness classes? Arrive early, use partner drills, chat after class and keep expectations modest. Here is what works.</description>
     </item>
   </channel>
 </rss>
