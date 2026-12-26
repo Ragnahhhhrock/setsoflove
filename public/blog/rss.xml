@@ -5,8 +5,16 @@
     <link>https://setsoflove.com/blog/</link>
     <description>Practical, friendly guides for single gym-goers: meeting people respectfully, building a profile, dating around training and staying safe.</description>
     <language>en-AU</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:19:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:37:00 +0800</lastBuildDate>
     <atom:link href="https://setsoflove.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How profile approval works on SetsOfLove</title>
+      <link>https://setsoflove.com/blog/how-profile-approval-works/</link>
+      <guid isPermaLink="true">https://setsoflove.com/blog/how-profile-approval-works/</guid>
+      <pubDate>Sat, 26 Dec 2026 05:37:00 +0800</pubDate>
+      <category>Profiles and photos</category>
+      <description>How dating profile approval works on SetsOfLove: every profile is checked before it goes live, edits need approval again, and rejections explain why.</description>
+    </item>
     <item>
       <title>Training partner or date? How to tell the difference</title>
       <link>https://setsoflove.com/blog/training-partner-or-date/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 05:42:00 +0800</pubDate>
       <category>Profiles and photos</category>
       <description>Gym photo lighting tips for your profile: find the window light, dodge overhead glare, adjust your phone and pick the best time of day.</description>
-    </item>
-    <item>
-      <title>Training in an Australian summer: heat and common sense</title>
-      <link>https://setsoflove.com/blog/training-in-an-australian-summer/</link>
-      <guid isPermaLink="true">https://setsoflove.com/blog/training-in-an-australian-summer/</guid>
-      <pubDate>Thu, 26 Nov 2026 19:44:00 +0800</pubDate>
-      <category>Perth and Australia</category>
-      <description>Training in summer heat in Australia: when to train, how to drink enough, protect your skin and spot the signs of heat illness, with general advice only.</description>
     </item>
   </channel>
 </rss>
